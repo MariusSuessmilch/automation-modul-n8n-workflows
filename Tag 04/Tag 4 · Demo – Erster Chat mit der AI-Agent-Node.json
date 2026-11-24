@@ -1,0 +1,106 @@
+{
+  "name": "Tag 4 · Erster Chat mit der AI-Agent-Node",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "e26db006-2c1e-43b1-89ac-5f403722cfb4",
+      "name": "When chat message received",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "2352967f-1f67-4c9a-bc81-dae4397ccdb4"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Antworte hilfsbereit und auf Deutsch."
+        }
+      },
+      "id": "a1b2c3d4-0004-4004-8004-000000000004",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.7,
+      "position": [
+        260,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "gpt-6-luna",
+          "mode": "list",
+          "cachedResultName": "gpt-6-luna"
+        },
+        "options": {}
+      },
+      "id": "a1b2c3d4-0005-4005-8005-000000000005",
+      "name": "OpenAI Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        140,
+        220
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "1yk2ThxfSTU2Tunm",
+          "name": "KIMA OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "## Erster Chat mit der AI-Agent-Node\nChat Trigger → AI Agent, darunter als Sub-Node das OpenAI Chat Model.\n\nKlick auf **Open chat** und schreib eine Nachricht: der Agent antwortet direkt im Chat.",
+        "height": 200,
+        "width": 420,
+        "color": 4
+      },
+      "id": "a1b2c3d4-0006-4006-8006-000000000006",
+      "name": "Sticky Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        -240
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "tags": []
+}
