@@ -1,0 +1,65 @@
+{
+  "name": "Tag 3 · Demo: NASA-API ohne und mit Schlüssel",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "n-0301",
+      "name": "Auf Knopfdruck starten",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.nasa.gov/planetary/apod",
+        "options": {}
+      },
+      "id": "n-0302",
+      "name": "Astronomie-Bild holen",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Demo: ohne und mit Schlüssel\n**1. Ohne Schlüssel:** Authentication steht auf None. Execute workflow: Die Node wird rot, die Meldung nennt 403 und `API_KEY_MISSING`.\n\n**2. Mit Schlüssel:** Authentication → Generic Credential Type, Generic Auth Type → Query Auth, das vorbereitete Credential wählen (Name `api_key`, Value dein Schlüssel). Noch einmal ausführen: Im Output stehen `title`, `date`, `explanation` und `url`.\n\nDas Credential vor der Demo anlegen, damit beim Teilen des Bildschirms kein Schlüssel zu sehen ist.",
+        "height": 320,
+        "width": 460,
+        "color": 4
+      },
+      "id": "sticky-0303",
+      "name": "Sticky Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Auf Knopfdruck starten": {
+      "main": [
+        [
+          {
+            "node": "Astronomie-Bild holen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": []
+}

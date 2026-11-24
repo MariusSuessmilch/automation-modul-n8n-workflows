@@ -15,16 +15,8 @@
     {
       "parameters": {
         "url": "https://api.nasa.gov/planetary/apod",
-        "sendQuery": true,
-        "specifyQuery": "keypair",
-        "queryParameters": {
-          "parameters": [
-            {
-              "name": "api_key",
-              "value": "DEMO_KEY"
-            }
-          ]
-        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpQueryAuth",
         "options": {}
       },
       "id": "n-0012",
@@ -38,8 +30,8 @@
     },
     {
       "parameters": {
-        "content": "## NASA APOD mit API-Key\nDer Key steckt als Query-Parameter `api_key` in der URL.\n\n`DEMO_KEY` ist der öffentliche Demo-Key – gedrosselt. Hol dir deinen eigenen kostenlosen Key auf **api.nasa.gov** und ersetze `DEMO_KEY`.\n\n*Sauberer geht es mit einer Query-Auth-Credential.* Fertig, wenn Status **200** kommt und im Output ein `title` steht.",
-        "height": 240,
+        "content": "## NASA APOD mit API-Key\nDer Schlüssel steht nicht im Workflow, sondern in einer Credential: **Authentication** → Generic Credential Type, **Generic Auth Type** → Query Auth, Name `api_key`, Value dein Schlüssel von **api.nasa.gov**.\n\nNach dem Import: in der Node **Create new credential** wählen und deinen eigenen Schlüssel eintragen. Unter Query Parameters steht nichts.\n\nFertig, wenn die Node grün ist und im Output `title`, `date` und `media_type` stehen.",
+        "height": 280,
         "width": 420,
         "color": 4
       },

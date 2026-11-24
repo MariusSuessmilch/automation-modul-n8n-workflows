@@ -17,7 +17,7 @@ Alternativ ohne Download: Dateiinhalt auf GitHub kopieren (Button **Copy raw fil
 | --- | --- |
 | Tag 01 | Mini-Übung: dein erster Workflow (Manual Trigger + Edit Fields) |
 | [Tag 02](Tag%2002/README.md) | Die 5 „Nodes in Aktion“-Beispiele, aktuelle Logik-Demos (IF, Switch, Merge, Aggregate; Split Out als Zusatzmaterial), Webhook, HTTP, SMTP, Tagesgruß-Mail, JSON-Body und Nachmittagsübung |
-| Tag 03 | API-Keys-Demo (3 Varianten), Datenquellen (OpenWeather, RSS, Google Sheets), NASA-APOD-Übung, Extra: Wetterbericht als HTML-Seite (Open-Meteo, ohne Key) |
+| Tag 03 | Demo NASA-API ohne und mit Schlüssel, NASA-APOD-Übung (eigener Schlüssel als Query-Auth-Credential), Extra: Wetterbericht als HTML-Seite (Open-Meteo, ohne Key); ältere Beispiele, nicht mehr auf den Folien: API-Keys-Demo mit OpenWeather (3 Varianten), Datenquellen (OpenWeather, RSS, Google Sheets) |
 | Tag 04 | E-Mail-Klassifizierung mit KI (Basis + Ausbau mit Switch-Routing) |
 | Tag 05 | Zielbild der Claude-in-Chrome-Demo, Recherche-Agent (AI Agent Node + Tools) |
 | Tag 06 | Multi-Agent-Content-Team (19 Nodes, Korrektur-Schleife + Human-in-the-Loop), Feedback-Formular |
@@ -30,7 +30,7 @@ Alternativ ohne Download: Dateiinhalt auf GitHub kopieren (Button **Copy raw fil
 
 - **Credentials:** Die Workflows referenzieren die Zugänge des Kurs-Servers (z. B. „KIMA OpenAi account", „SerpAPI"). In einer eigenen n8n-Instanz musst du nach dem Import eigene Credentials anlegen und in den betroffenen Nodes auswählen. Die Dateien enthalten **keine** API-Keys oder Passwörter.
 - **Send-Email-Nodes:** Wähle nach dem Import dein eigenes SMTP-Credential sowie einen erlaubten Absender und dein eigenes Testpostfach. Die aktuellen Tag-2-Mailübungen enthalten keine Credential-Referenz; ältere Beispiele können noch auf einen Kurs-Zugang verweisen.
-- Die NASA-Übung nutzt den öffentlichen `DEMO_KEY` von [api.nasa.gov](https://api.nasa.gov) — für mehr als ein paar Testaufrufe dort einen eigenen (kostenlosen) Key holen.
+- Die NASA-Demo und die NASA-Übung brauchen einen eigenen kostenlosen Schlüssel von [api.nasa.gov](https://api.nasa.gov) (Vorname, Nachname, E-Mail), hinterlegt als Query-Auth-Credential mit dem Namen `api_key`. Der öffentliche `DEMO_KEY` reicht im Kurs nicht: Er gilt je IP-Adresse, und alle Aufrufe kommen vom Kurs-Server.
 - Die KI-Workflows (Tag 4–7) sind auf `gpt-6-luna` eingestellt; jedes andere Chat-Modell funktioniert genauso.
 - **Platzhalter:** `deine@mail.de` (Mail-Empfänger), `DEIN_OPENWEATHER_KEY` (API-Keys-Demo Tag 3) und `DEINE_GOOGLE_SHEET_ID` (Sheets-Workflows Tag 2) ersetzt du nach dem Import durch eigene Werte. Einen kostenlosen OpenWeather-Key gibt es auf [openweathermap.org](https://openweathermap.org/api).
 - Der Langzeit-Memory-Workflow (Tag 7) referenziert eine n8n **Data Table** namens `kundennotizen` — lege sie in deiner Instanz an (Spalten `kunde`, `notiz`) und wähle sie in den beiden Data-Table-Tools neu aus.
