@@ -33,7 +33,7 @@
       "id": "960dedb7-ed6d-43ed-b6db-21f3d7bec142",
       "name": "OpenAI Chat Model 3",
       "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
-      "typeVersion": 1.2,
+      "typeVersion": 1.3,
       "position": [
         -912,
         336
@@ -58,7 +58,7 @@
       "id": "d3a6d526-c77b-498b-a5e7-2bc0d144503f",
       "name": "OpenAI Chat Model 2",
       "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
-      "typeVersion": 1.2,
+      "typeVersion": 1.3,
       "position": [
         -1520,
         336
@@ -83,7 +83,7 @@
       "id": "d7f6b787-8cad-4acc-8481-7fceb33c579e",
       "name": "OpenAI Chat Model 1",
       "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
-      "typeVersion": 1.2,
+      "typeVersion": 1.3,
       "position": [
         -2144,
         336

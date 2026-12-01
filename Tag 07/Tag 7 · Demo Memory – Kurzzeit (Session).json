@@ -43,7 +43,7 @@
       "id": "ffdcd646-fbaf-4fa9-ad23-878a200c6a09",
       "name": "OpenAI Chat Model",
       "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
-      "typeVersion": 1.2,
+      "typeVersion": 1.3,
       "position": [
         -368,
         -144
