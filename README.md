@@ -9,7 +9,14 @@ Alle Beispiel-Workflows aus dem Automation-Modul der KI-Manager-Ausbildung, sort
 3. Menü oben rechts (**⋮**) → **Import from File…** → die heruntergeladene Datei wählen.
 4. Speichern. Fertig.
 
-Alternativ ohne Download: Dateiinhalt auf GitHub kopieren (Button **Copy raw file**), in n8n auf den leeren Canvas klicken und mit `Strg+V` / `Cmd+V` einfügen.
+Schneller geht es ohne Download:
+
+1. Die `.json`-Datei auf GitHub öffnen und oben rechts in der Dateiansicht auf das Kopier-Symbol neben **Raw** klicken (**Copy raw file**).
+2. In n8n einen leeren Workflow öffnen und einmal in die Arbeitsfläche klicken.
+3. Mit `Cmd+V` (Mac) bzw. `Strg+V` (Windows) einfügen.
+4. Danach in den betroffenen Nodes die Credentials auswählen und speichern.
+
+**Import from URL** gibt es nicht mehr: Laut [n8n-Doku](https://docs.n8n.io/workflows/export-import/) wurde die Option mit n8n 3.0 entfernt.
 
 ## Was ist drin?
 
@@ -22,6 +29,7 @@ Alternativ ohne Download: Dateiinhalt auf GitHub kopieren (Button **Copy raw fil
 | Tag 05 | Zielbild der Claude-in-Chrome-Demo, Recherche-Agent (AI Agent Node + Tools) |
 | Tag 06 | Multi-Agent-Content-Team (19 Nodes, Korrektur-Schleife + Human-in-the-Loop), Feedback-Formular |
 | Tag 07 | Memory-Demos: Kurzzeit (Session) vs. Langzeit (persistente Data Table) |
+| Tag 09 | Live-Demo: QS-Agent mit Werkzeug „SOP holen“, Prüfer und Freigabe per Send and Wait (Übungs-API, Pharma-Meldung 05) |
 | [Praxistag 01](Praxistag%2001/README.md) | Musterlösung: sechs Anfragen, doppelte IDs entfernen, nach Thema verteilen und Ergebnisse prüfen |
 | [Praxistag 02](Praxistag%2002/README.md) | Musterlösung: Reisekosten-Agent im Chat, holt Wechselkurse per HTTP Request (URL vom Modell) und rechnet mit dem Calculator |
 | [Praxistag 03](Praxistag%2003/README.md) | Musterlösung: Ein Agent schreibt Kundenantworten, ein zweiter prüft sie gegen ein Faktenblatt (Structured Output Parser), IF verteilt auf versandbereit oder Mensch prüft |

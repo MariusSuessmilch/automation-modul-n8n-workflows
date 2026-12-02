@@ -6,6 +6,8 @@ Abgleich mit dem [Miro-Kursboard](https://miro.com/app/board/uXjVH5lK5XY=/) vom 
 
 Die kurzen Dateinamen entsprechen den Importverweisen auf dem Board. Datei öffnen, **Download raw file** wählen und in n8n über **Import from File…** importieren.
 
+Schneller ohne Download: Auf GitHub in der Dateiansicht das Kopier-Symbol neben **Raw** klicken (**Copy raw file**). In n8n einen leeren Workflow öffnen, in die Arbeitsfläche klicken und mit `Cmd+V` (Mac) bzw. `Strg+V` (Windows) einfügen. Danach in den betroffenen Nodes die Credentials auswählen. **Import from URL** gibt es nicht mehr: Laut [n8n-Doku](https://docs.n8n.io/workflows/export-import/) wurde die Option mit n8n 3.0 entfernt.
+
 | Board-Inhalt | Importdatei | Ablauf |
 | --- | --- | --- |
 | IF: Wenn-Dann-Logik | [tag2-logic-if.json](tag2-logic-if.json) | Manual Trigger → The Decoder RSS → Titel enthält KI? (Ausgänge true und false) |
