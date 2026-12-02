@@ -1,5 +1,5 @@
 {
-  "name": "Tag 2 · Nodes in Aktion 4: Wichtige Mails ans Team melden",
+  "name": "Tag 2 · Nodes in Aktion 4: Daten holen und verzweigen",
   "nodes": [
     {
       "parameters": {},
@@ -28,7 +28,7 @@
     },
     {
       "parameters": {
-        "content": "## 4 – Wichtige Mails ans Team melden\n\n**Die erste Entscheidung:** Ein Startknopf holt Daten, dann prüft eine Weiche eine Bedingung und wählt einen von zwei Pfaden.\n\n**Lernziel:** Nicht jeder Pfad macht dasselbe – IF trifft eine Ja/Nein-Entscheidung.\n\n**Denkmodell:** Auslöser (Wann?) → Aktion (Was?) → Entscheidung (Wie?)\n\n*Diese Version läuft ohne Zugangsdaten komplett grün durch – keine roten Warnzeichen.*",
+        "content": "## 4 – Daten holen und verzweigen\n\n**Die erste Entscheidung:** Ein Startknopf holt Daten, dann prüft eine Weiche eine Bedingung und wählt einen von zwei Pfaden.\n\n**Lernziel:** Nicht jeder Pfad macht dasselbe – IF trifft eine Ja/Nein-Entscheidung.\n\n**Denkmodell:** Auslöser (Wann?) → Aktion (Was?) → Entscheidung (Wie?)\n\n*Diese Version läuft ohne Zugangsdaten komplett grün durch – keine roten Warnzeichen.*",
         "height": 264,
         "width": 1028,
         "color": 4

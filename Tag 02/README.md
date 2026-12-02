@@ -50,7 +50,7 @@ Die fünf „Nodes in Aktion“-Dateien bleiben als Ablaufbeispiele erhalten:
 1. Auf Knopfdruck Daten holen
 2. Die tägliche Info-Mail
 3. Vom Formular in die Tabelle
-4. Wichtige Mails ans Team melden
+4. Daten holen und verzweigen
 5. Anfragen ans richtige Team
 
 Slack und Google Sheets sind laut Board hier Beispiele. Die betreffenden Dateien benötigen eigene Credentials, Zielkanäle bzw. Tabellen und Feldzuordnungen; ihre Existenz bedeutet nicht, dass diese Integrationen fertig eingerichtet oder live geprüft sind.
